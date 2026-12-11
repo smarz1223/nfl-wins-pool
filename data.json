@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 04:17:17",
+  "updated": "2026-12-11 14:00:25",
   "current_week": 13,
   "total_weeks": 18,
   "week_order": [
@@ -67,13 +67,13 @@
         "LAR",
         "MIN"
       ],
-      "w": 22,
+      "w": 23,
       "l": 14,
       "t": 0,
-      "pd": 109,
-      "pct": 0.6111,
+      "pd": 110,
+      "pct": 0.6216,
       "rank": 2,
-      "gb": 1.0
+      "gb": 0.5
     },
     {
       "owner": "MARZ",
@@ -158,12 +158,12 @@
         "PIT"
       ],
       "w": 16,
-      "l": 20,
+      "l": 21,
       "t": 0,
-      "pd": -87,
-      "pct": 0.4444,
+      "pd": -88,
+      "pct": 0.4324,
       "rank": 8,
-      "gb": 7.0
+      "gb": 7.5
     },
     {
       "owner": "KEV",
@@ -359,10 +359,10 @@
       "team": "NE",
       "name": "New England Patriots",
       "w": 7,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pct": 0.5833,
-      "pd": 6,
+      "pct": 0.5385,
+      "pd": 5,
       "w2025": 14
     },
     {
@@ -430,11 +430,11 @@
       "owner": "MERG",
       "team": "MIN",
       "name": "Minnesota Vikings",
-      "w": 9,
+      "w": 10,
       "l": 3,
       "t": 0,
-      "pct": 0.75,
-      "pd": 52,
+      "pct": 0.7692,
+      "pd": 53,
       "w2025": 9
     },
     {
@@ -792,8 +792,8 @@
       "team": "DET",
       "owner": "JIMMY",
       "actual_wins": 9.0,
-      "optimal_wins": 9.0,
-      "value": 0.0
+      "optimal_wins": 10.0,
+      "value": -1.0
     },
     {
       "pick": 5,
@@ -919,9 +919,9 @@
       "pick": 20,
       "team": "MIN",
       "owner": "MERG",
-      "actual_wins": 9.0,
+      "actual_wins": 10.0,
       "optimal_wins": 5.0,
-      "value": 4.0
+      "value": 5.0
     },
     {
       "pick": 21,
@@ -1127,14 +1127,14 @@
         "cum_t": 0
       },
       "w13": {
-        "w": 2,
+        "w": 1,
         "l": 1,
-        "t": 0,
-        "pct": 0.4444,
-        "cum_pct": 0.4444,
-        "cum_w": 16,
+        "t": 1,
+        "pct": 0.4306,
+        "cum_pct": 0.4306,
+        "cum_w": 15,
         "cum_l": 20,
-        "cum_t": 0
+        "cum_t": 1
       }
     },
     "ANT": {
@@ -2406,7 +2406,7 @@
         "result": "W"
       },
       "w13": {
-        "result": "W"
+        "result": "T"
       }
     },
     "PIT": {
