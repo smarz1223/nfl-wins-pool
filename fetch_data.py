@@ -165,37 +165,86 @@ def load_snapshots():
     return {"weeks": [], "cumulative_by_week": {}}
 
 
-def update_snapshots(snapshots, team_meta, not_picked):
-    """Record this run's cumulative per-team totals under the current week
-    key. The current week number = the max games played by any team this
-    run (a team on bye that week will simply lag by one). Overwrites the
-    same week's entry on re-run, so running this script twice in one week
-    is always safe."""
+SEASON_START = (2026, 9, 10)   # Thursday of NFL Week 1 (kickoff game)
+ROLLOVER_HOUR_ET = 12           # new week begins Thursday at noon Eastern
+
+
+def calendar_week(now_utc=None):
+    """NFL week number from the calendar, NOT from games played (byes make
+    games-played drift from the week number after week 4). Week N begins
+    Thursday noon ET. Returns 0 before the season starts, max TOTAL_WEEKS."""
+    from datetime import datetime, timezone, timedelta
+    from zoneinfo import ZoneInfo
+    et = ZoneInfo("America/New_York")
+    now = (now_utc or datetime.now(timezone.utc)).astimezone(et)
+    start = datetime(*SEASON_START, ROLLOVER_HOUR_ET, tzinfo=et)
+    if now < start:
+        return 0
+    wk = (now - start).days // 7 + 1
+    return min(wk, TOTAL_WEEKS)
+
+
+def update_snapshots(snapshots, team_meta, not_picked, week_num=None):
+    """Record this run's cumulative per-team totals under the CALENDAR week key.
+    - Re-running within a week overwrites that week's entry (idempotent).
+    - A brand-new week key is only created once at least one team's games
+      changed versus the latest snapshot, so Thursday mornings before any
+      result is entered never produce a column of empty BYEs.
+    - Safety guard: if any team jumps 2+ games (or goes backwards) versus the
+      previous week's snapshot, something is wrong (missed run / week mix-up),
+      so we stop WITHOUT writing instead of corrupting history."""
     all_teams = dict(team_meta)
     for np in not_picked:
         all_teams[np["team"]] = np
 
-    max_games = max((t["games"] for t in all_teams.values()), default=0)
-    if max_games == 0:
-        return snapshots, None  # season hasn't started yet - nothing to snapshot
+    if sum(t["games"] for t in all_teams.values()) == 0:
+        return snapshots, None  # nothing played yet
 
-    week_key = "w{}".format(max_games)
     cum = {abbr: {"w": t["w"], "l": t["l"], "games": t["games"], "pd": t["pd"]} for abbr, t in all_teams.items()}
-    snapshots["cumulative_by_week"][week_key] = cum
-    if week_key not in snapshots["weeks"]:
-        snapshots["weeks"].append(week_key)
-        snapshots["weeks"].sort(key=lambda w: int(w[1:]))
+    weeks = snapshots["weeks"]
+    cbw = snapshots["cumulative_by_week"]
+    latest = weeks[-1] if weeks else None
+    wk = calendar_week() if week_num is None else week_num
+    if latest is not None:
+        wk = max(wk, int(latest[1:]))
+    wk = max(wk, 1)
+    week_key = "w{}".format(wk)
+
+    if week_key not in cbw:
+        if latest is not None:
+            changed = any(cum[a]["games"] != cbw[latest].get(a, {}).get("games", 0) for a in cum)
+            if not changed:
+                return snapshots, latest  # new week, no results yet - keep showing the last real week
+        prev_key = latest
+    else:
+        idx = weeks.index(week_key)
+        prev_key = weeks[idx - 1] if idx > 0 else None
+
+    if prev_key is not None:
+        for a, c in cum.items():
+            pg = cbw[prev_key].get(a, {}).get("games", 0)
+            if c["games"] - pg >= 2 or c["games"] < pg:
+                raise SystemExit(
+                    "ABORT: {} games went {} -> {} between {} and {}. Not writing snapshots. "
+                    "Check the sheet and weekly_snapshots.json.".format(a, pg, c["games"], prev_key, week_key))
+
+    cbw[week_key] = cum
+    if week_key not in weeks:
+        weeks.append(week_key)
+        weeks.sort(key=lambda w: int(w[1:]))
     return snapshots, week_key
 
 
-def derive_week_result(prev, cur):
-    """prev/cur are {"w","l","games"} cumulative dicts (prev may be None)."""
+def derive_week_result(prev, cur, is_latest=False):
+    """prev/cur are {"w","l","games"} cumulative dicts (prev may be None).
+    In the latest week a team with no new game is PEND (hasn't played yet);
+    once a later week exists, the same state is a true BYE."""
     prev_games = prev["games"] if prev else 0
     d_games = cur["games"] - prev_games
     if cur["games"] == 0:
         return "PEND"
     if d_games <= 0:
-        return "BYE"
+        return "PEND" if is_latest else "BYE"
     d_w = cur["w"] - (prev["w"] if prev else 0)
     d_l = cur["l"] - (prev["l"] if prev else 0)
     if d_w > d_l:
@@ -219,7 +268,7 @@ def build_weekly_data(snapshots, all_team_abbrs, owner_teams):
                 weekly_by_team[abbr][wk] = {"result": "PEND"}
                 continue
             prev = cbw[prev_wk].get(abbr) if prev_wk else None
-            weekly_by_team[abbr][wk] = {"result": derive_week_result(prev, cur)}
+            weekly_by_team[abbr][wk] = {"result": derive_week_result(prev, cur, i == len(weeks) - 1)}
 
     owner_weekly = {}
     for owner, teams in owner_teams.items():
