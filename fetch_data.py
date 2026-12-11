@@ -223,10 +223,15 @@ def update_snapshots(snapshots, team_meta, not_picked, week_num=None):
     if prev_key is not None:
         for a, c in cum.items():
             pg = cbw[prev_key].get(a, {}).get("games", 0)
-            if c["games"] - pg >= 2 or c["games"] < pg:
+            pw = cbw[prev_key].get(a, {}).get("w", 0)
+            pl = cbw[prev_key].get(a, {}).get("l", 0)
+            dg, dw, dl = c["games"] - pg, c["w"] - pw, c["l"] - pl
+            # one game can only add a win, a loss, or (tie) neither; no game adds nothing
+            if (dg, dw, dl) not in ((0, 0, 0), (1, 1, 0), (1, 0, 1), (1, 0, 0)):
                 raise SystemExit(
-                    "ABORT: {} games went {} -> {} between {} and {}. Not writing snapshots. "
-                    "Check the sheet and weekly_snapshots.json.".format(a, pg, c["games"], prev_key, week_key))
+                    "ABORT: {} changed by games {:+d}, wins {:+d}, losses {:+d} between {} and {}. "
+                    "Not writing snapshots. Check the sheet (or a past-week correction) and weekly_snapshots.json."
+                    .format(a, dg, dw, dl, prev_key, week_key))
 
     cbw[week_key] = cum
     if week_key not in weeks:
