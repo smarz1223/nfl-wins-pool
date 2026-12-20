@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 15:45:49",
+  "updated": "2026-12-20 16:01:04",
   "current_week": 15,
   "total_weeks": 18,
   "week_order": [
@@ -65,6 +65,21 @@
       "gb": 0
     },
     {
+      "owner": "MARZ",
+      "teams": [
+        "BUF",
+        "CLE",
+        "DAL"
+      ],
+      "w": 25,
+      "l": 15,
+      "t": 0,
+      "pd": 109,
+      "pct": 0.625,
+      "rank": 2,
+      "gb": 2.0
+    },
+    {
       "owner": "MERG",
       "teams": [
         "CAR",
@@ -76,21 +91,6 @@
       "t": 0,
       "pd": 112,
       "pct": 0.6154,
-      "rank": 2,
-      "gb": 2.5
-    },
-    {
-      "owner": "MARZ",
-      "teams": [
-        "BUF",
-        "CLE",
-        "DAL"
-      ],
-      "w": 24,
-      "l": 15,
-      "t": 0,
-      "pd": 103,
-      "pct": 0.6154,
       "rank": 3,
       "gb": 2.5
     },
@@ -101,11 +101,11 @@
         "SEA",
         "TEN"
       ],
-      "w": 21,
-      "l": 18,
+      "w": 22,
+      "l": 19,
       "t": 0,
-      "pd": 82,
-      "pct": 0.5385,
+      "pd": 84,
+      "pct": 0.5366,
       "rank": 4,
       "gb": 5.5
     },
@@ -192,12 +192,12 @@
         "PHI"
       ],
       "w": 14,
-      "l": 25,
+      "l": 26,
       "t": 0,
-      "pd": -177,
-      "pct": 0.359,
+      "pd": -185,
+      "pct": 0.35,
       "rank": 10,
-      "gb": 12.5
+      "gb": 13.0
     }
   ],
   "team_rows": [
@@ -218,11 +218,11 @@
       "owner": "MARZ",
       "team": "BUF",
       "name": "Buffalo Bills",
-      "w": 11,
+      "w": 12,
       "l": 2,
       "t": 0,
-      "pct": 0.8462,
-      "pd": 109,
+      "pct": 0.8571,
+      "pd": 115,
       "w2025": 12
     },
     {
@@ -254,11 +254,11 @@
       "owner": "PHIL",
       "team": "SEA",
       "name": "Seattle Seahawks",
-      "w": 8,
+      "w": 9,
       "l": 5,
       "t": 0,
-      "pct": 0.6154,
-      "pd": 99,
+      "pct": 0.6429,
+      "pd": 107,
       "w2025": 14
     },
     {
@@ -315,10 +315,10 @@
       "team": "PHI",
       "name": "Philadelphia Eagles",
       "w": 4,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pct": 0.3077,
-      "pd": -97,
+      "pct": 0.2857,
+      "pd": -105,
       "w2025": 11
     },
     {
@@ -375,10 +375,10 @@
       "team": "CHI",
       "name": "Chicago Bears",
       "w": 11,
-      "l": 2,
+      "l": 3,
       "t": 0,
-      "pct": 0.8462,
-      "pd": 93,
+      "pct": 0.7857,
+      "pd": 87,
       "w2025": 11
     },
     {
@@ -779,8 +779,8 @@
       "pick": 2,
       "team": "BUF",
       "owner": "MARZ",
-      "actual_wins": 11.0,
-      "optimal_wins": 11.0,
+      "actual_wins": 12.0,
+      "optimal_wins": 12.0,
       "value": 0.0
     },
     {
@@ -803,9 +803,9 @@
       "pick": 5,
       "team": "SEA",
       "owner": "PHIL",
-      "actual_wins": 8.0,
+      "actual_wins": 9.0,
       "optimal_wins": 10.0,
-      "value": -2.0
+      "value": -1.0
     },
     {
       "pick": 6,
@@ -844,8 +844,8 @@
       "team": "PHI",
       "owner": "FUR",
       "actual_wins": 4.0,
-      "optimal_wins": 8.0,
-      "value": -4.0
+      "optimal_wins": 9.0,
+      "value": -5.0
     },
     {
       "pick": 11,
@@ -1608,12 +1608,12 @@
       },
       "w15": {
         "w": 0,
-        "l": 0,
+        "l": 1,
         "t": 0,
-        "pct": 0.359,
-        "cum_pct": 0.359,
+        "pct": 0.35,
+        "cum_pct": 0.35,
         "cum_w": 14,
-        "cum_l": 25,
+        "cum_l": 26,
         "cum_t": 0
       }
     },
@@ -2215,12 +2215,12 @@
         "cum_t": 0
       },
       "w15": {
-        "w": 0,
+        "w": 1,
         "l": 0,
         "t": 0,
-        "pct": 0.6154,
-        "cum_pct": 0.6154,
-        "cum_w": 24,
+        "pct": 0.625,
+        "cum_pct": 0.625,
+        "cum_w": 25,
         "cum_l": 15,
         "cum_t": 0
       }
@@ -2519,13 +2519,13 @@
         "cum_t": 0
       },
       "w15": {
-        "w": 0,
-        "l": 0,
+        "w": 1,
+        "l": 1,
         "t": 0,
-        "pct": 0.5385,
-        "cum_pct": 0.5385,
-        "cum_w": 21,
-        "cum_l": 18,
+        "pct": 0.5366,
+        "cum_pct": 0.5366,
+        "cum_w": 22,
+        "cum_l": 19,
         "cum_t": 0
       }
     }
@@ -3092,7 +3092,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "DET": {
@@ -3562,7 +3562,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "CLE": {
@@ -3844,7 +3844,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "SEA": {
@@ -3891,7 +3891,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "TEN": {
