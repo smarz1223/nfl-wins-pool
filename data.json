@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 16:01:04",
+  "updated": "2026-12-21 14:32:58",
   "current_week": 15,
   "total_weeks": 18,
   "week_order": [
@@ -56,13 +56,28 @@
         "SF",
         "TB"
       ],
-      "w": 27,
-      "l": 13,
+      "w": 28,
+      "l": 14,
       "t": 0,
-      "pd": 290,
-      "pct": 0.675,
+      "pd": 284,
+      "pct": 0.6667,
       "rank": 1,
       "gb": 0
+    },
+    {
+      "owner": "MERG",
+      "teams": [
+        "CAR",
+        "LAR",
+        "MIN"
+      ],
+      "w": 26,
+      "l": 16,
+      "t": 0,
+      "pd": 141,
+      "pct": 0.619,
+      "rank": 2,
+      "gb": 2.0
     },
     {
       "owner": "MARZ",
@@ -72,57 +87,12 @@
         "DAL"
       ],
       "w": 25,
-      "l": 15,
+      "l": 17,
       "t": 0,
-      "pd": 109,
-      "pct": 0.625,
-      "rank": 2,
-      "gb": 2.0
-    },
-    {
-      "owner": "MERG",
-      "teams": [
-        "CAR",
-        "LAR",
-        "MIN"
-      ],
-      "w": 24,
-      "l": 15,
-      "t": 0,
-      "pd": 112,
-      "pct": 0.6154,
+      "pd": 94,
+      "pct": 0.5952,
       "rank": 3,
-      "gb": 2.5
-    },
-    {
-      "owner": "PHIL",
-      "teams": [
-        "CHI",
-        "SEA",
-        "TEN"
-      ],
-      "w": 22,
-      "l": 19,
-      "t": 0,
-      "pd": 84,
-      "pct": 0.5366,
-      "rank": 4,
-      "gb": 5.5
-    },
-    {
-      "owner": "JIMMY",
-      "teams": [
-        "DET",
-        "IND",
-        "WAS"
-      ],
-      "w": 20,
-      "l": 18,
-      "t": 1,
-      "pd": -3,
-      "pct": 0.5256,
-      "rank": 5,
-      "gb": 6.0
+      "gb": 3.0
     },
     {
       "owner": "DOM",
@@ -131,13 +101,43 @@
         "DEN",
         "NYG"
       ],
-      "w": 20,
+      "w": 23,
       "l": 18,
       "t": 1,
-      "pd": -78,
-      "pct": 0.5256,
+      "pd": -68,
+      "pct": 0.5595,
+      "rank": 4,
+      "gb": 4.5
+    },
+    {
+      "owner": "PHIL",
+      "teams": [
+        "CHI",
+        "SEA",
+        "TEN"
+      ],
+      "w": 23,
+      "l": 19,
+      "t": 0,
+      "pd": 90,
+      "pct": 0.5476,
+      "rank": 5,
+      "gb": 5.0
+    },
+    {
+      "owner": "JIMMY",
+      "teams": [
+        "DET",
+        "IND",
+        "WAS"
+      ],
+      "w": 21,
+      "l": 20,
+      "t": 1,
+      "pd": -7,
+      "pct": 0.5119,
       "rank": 6,
-      "gb": 6.0
+      "gb": 6.5
     },
     {
       "owner": "ANT",
@@ -146,13 +146,13 @@
         "HOU",
         "NYJ"
       ],
-      "w": 18,
-      "l": 21,
+      "w": 19,
+      "l": 23,
       "t": 0,
-      "pd": 72,
-      "pct": 0.4615,
+      "pd": 62,
+      "pct": 0.4524,
       "rank": 7,
-      "gb": 8.5
+      "gb": 9.0
     },
     {
       "owner": "ADAM B",
@@ -163,11 +163,26 @@
       ],
       "w": 17,
       "l": 23,
-      "t": 0,
+      "t": 1,
       "pd": -93,
-      "pct": 0.425,
+      "pct": 0.4268,
       "rank": 8,
       "gb": 10.0
+    },
+    {
+      "owner": "FUR",
+      "teams": [
+        "GB",
+        "NO",
+        "PHI"
+      ],
+      "w": 16,
+      "l": 26,
+      "t": 0,
+      "pd": -152,
+      "pct": 0.381,
+      "rank": 9,
+      "gb": 12.0
     },
     {
       "owner": "KEV",
@@ -177,25 +192,10 @@
         "MIA"
       ],
       "w": 14,
-      "l": 25,
-      "t": 0,
-      "pd": -95,
-      "pct": 0.359,
-      "rank": 9,
-      "gb": 12.5
-    },
-    {
-      "owner": "FUR",
-      "teams": [
-        "GB",
-        "NO",
-        "PHI"
-      ],
-      "w": 14,
       "l": 26,
-      "t": 0,
-      "pd": -185,
-      "pct": 0.35,
+      "t": 1,
+      "pd": -116,
+      "pct": 0.3537,
       "rank": 10,
       "gb": 13.0
     }
@@ -206,11 +206,11 @@
       "owner": "MERG",
       "team": "LAR",
       "name": "Los Angeles Rams",
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pct": 0.5385,
-      "pd": 52,
+      "pct": 0.5714,
+      "pd": 59,
       "w2025": 12
     },
     {
@@ -232,8 +232,8 @@
       "name": "Baltimore Ravens",
       "w": 4,
       "l": 9,
-      "t": 0,
-      "pct": 0.3077,
+      "t": 1,
+      "pct": 0.3214,
       "pd": -56,
       "w2025": 8
     },
@@ -242,11 +242,11 @@
       "owner": "JIMMY",
       "team": "DET",
       "name": "Detroit Lions",
-      "w": 10,
+      "w": 11,
       "l": 3,
       "t": 0,
-      "pct": 0.7692,
-      "pd": 79,
+      "pct": 0.7857,
+      "pd": 82,
       "w2025": 9
     },
     {
@@ -266,11 +266,11 @@
       "owner": "DOM",
       "team": "DEN",
       "name": "Denver Broncos",
-      "w": 10,
+      "w": 11,
       "l": 3,
       "t": 0,
-      "pct": 0.7692,
-      "pd": 37,
+      "pct": 0.7857,
+      "pd": 38,
       "w2025": 14
     },
     {
@@ -279,10 +279,10 @@
       "team": "CIN",
       "name": "Cincinnati Bengals",
       "w": 9,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pct": 0.6923,
-      "pd": 86,
+      "pct": 0.6429,
+      "pd": 61,
       "w2025": 6
     },
     {
@@ -327,10 +327,10 @@
       "team": "HOU",
       "name": "Houston Texans",
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pct": 0.3846,
-      "pd": 34,
+      "pct": 0.3571,
+      "pd": 28,
       "w2025": 12
     },
     {
@@ -338,11 +338,11 @@
       "owner": "FUR",
       "team": "GB",
       "name": "Green Bay Packers",
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pct": 0.5385,
-      "pd": 2,
+      "pct": 0.5714,
+      "pd": 23,
       "w2025": 10
     },
     {
@@ -387,10 +387,10 @@
       "team": "DAL",
       "name": "Dallas Cowboys",
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pct": 0.3846,
-      "pd": -2,
+      "pct": 0.3571,
+      "pd": -9,
       "w2025": 8
     },
     {
@@ -398,11 +398,11 @@
       "owner": "LON",
       "team": "JAX",
       "name": "Jacksonville Jaguars",
-      "w": 9,
+      "w": 10,
       "l": 4,
       "t": 0,
-      "pct": 0.6923,
-      "pd": 137,
+      "pct": 0.7143,
+      "pd": 143,
       "w2025": 13
     },
     {
@@ -411,10 +411,10 @@
       "team": "IND",
       "name": "Indianapolis Colts",
       "w": 4,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pct": 0.3077,
-      "pd": -63,
+      "pct": 0.2857,
+      "pd": -69,
       "w2025": 8
     },
     {
@@ -422,11 +422,11 @@
       "owner": "DOM",
       "team": "NYG",
       "name": "New York Giants",
-      "w": 7,
+      "w": 8,
       "l": 5,
       "t": 1,
-      "pct": 0.5769,
-      "pd": -22,
+      "pct": 0.6071,
+      "pd": -14,
       "w2025": 4
     },
     {
@@ -435,10 +435,10 @@
       "team": "MIN",
       "name": "Minnesota Vikings",
       "w": 10,
-      "l": 3,
+      "l": 4,
       "t": 0,
-      "pct": 0.7692,
-      "pd": 53,
+      "pct": 0.7143,
+      "pd": 50,
       "w2025": 9
     },
     {
@@ -447,10 +447,10 @@
       "team": "TB",
       "name": "Tampa Bay Buccaneers",
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "pct": 0.3846,
-      "pd": 5,
+      "pct": 0.3571,
+      "pd": -7,
       "w2025": 8
     },
     {
@@ -458,11 +458,11 @@
       "owner": "DOM",
       "team": "ATL",
       "name": "Atlanta Falcons",
-      "w": 3,
+      "w": 4,
       "l": 10,
       "t": 0,
-      "pct": 0.2308,
-      "pd": -93,
+      "pct": 0.2857,
+      "pd": -92,
       "w2025": 8
     },
     {
@@ -472,8 +472,8 @@
       "name": "Pittsburgh Steelers",
       "w": 8,
       "l": 5,
-      "t": 0,
-      "pct": 0.6154,
+      "t": 1,
+      "pct": 0.6071,
       "pd": 20,
       "w2025": 10
     },
@@ -482,11 +482,11 @@
       "owner": "FUR",
       "team": "NO",
       "name": "New Orleans Saints",
-      "w": 3,
+      "w": 4,
       "l": 10,
       "t": 0,
-      "pct": 0.2308,
-      "pd": -82,
+      "pct": 0.2857,
+      "pd": -70,
       "w2025": 6
     },
     {
@@ -495,10 +495,10 @@
       "team": "WAS",
       "name": "Washington Commanders",
       "w": 6,
-      "l": 6,
+      "l": 7,
       "t": 1,
-      "pct": 0.5,
-      "pd": -19,
+      "pct": 0.4643,
+      "pd": -20,
       "w2025": 5
     },
     {
@@ -506,11 +506,11 @@
       "owner": "MERG",
       "team": "CAR",
       "name": "Carolina Panthers",
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pct": 0.5385,
-      "pd": 7,
+      "pct": 0.5714,
+      "pd": 32,
       "w2025": 8
     },
     {
@@ -518,11 +518,11 @@
       "owner": "PHIL",
       "team": "TEN",
       "name": "Tennessee Titans",
-      "w": 2,
+      "w": 3,
       "l": 11,
       "t": 0,
-      "pct": 0.1538,
-      "pd": -110,
+      "pct": 0.2143,
+      "pd": -104,
       "w2025": 3
     },
     {
@@ -530,11 +530,11 @@
       "owner": "ANT",
       "team": "NYJ",
       "name": "New York Jets",
-      "w": 4,
+      "w": 5,
       "l": 9,
       "t": 0,
-      "pct": 0.3077,
-      "pd": -48,
+      "pct": 0.3571,
+      "pd": -27,
       "w2025": 3
     },
     {
@@ -543,10 +543,10 @@
       "team": "CLE",
       "name": "Cleveland Browns",
       "w": 8,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pct": 0.6154,
-      "pd": -4,
+      "pct": 0.5714,
+      "pd": -12,
       "w2025": 5
     },
     {
@@ -555,10 +555,10 @@
       "team": "MIA",
       "name": "Miami Dolphins",
       "w": 1,
-      "l": 12,
+      "l": 13,
       "t": 0,
-      "pct": 0.0769,
-      "pd": -141,
+      "pct": 0.0714,
+      "pd": -162,
       "w2025": 7
     }
   ],
@@ -748,21 +748,21 @@
     {
       "team": "ARI",
       "name": "Arizona Cardinals",
-      "pct": 0.3077,
+      "pct": 0.2857,
       "w2025": 3,
-      "pd": -141,
+      "pd": -162,
       "w": 4,
-      "l": 9,
+      "l": 10,
       "t": 0
     },
     {
       "team": "LV",
       "name": "Las Vegas Raiders",
-      "pct": 0.3846,
+      "pct": 0.3571,
       "w2025": 3,
-      "pd": -72,
+      "pd": -73,
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0
     }
   ],
@@ -771,9 +771,9 @@
       "pick": 1,
       "team": "LAR",
       "owner": "MERG",
-      "actual_wins": 7.0,
+      "actual_wins": 8.0,
       "optimal_wins": 13.0,
-      "value": -6.0
+      "value": -5.0
     },
     {
       "pick": 2,
@@ -787,16 +787,16 @@
       "pick": 3,
       "team": "BAL",
       "owner": "KEV",
-      "actual_wins": 4.0,
+      "actual_wins": 4.5,
       "optimal_wins": 11.0,
-      "value": -7.0
+      "value": -6.5
     },
     {
       "pick": 4,
       "team": "DET",
       "owner": "JIMMY",
-      "actual_wins": 10.0,
-      "optimal_wins": 10.0,
+      "actual_wins": 11.0,
+      "optimal_wins": 11.0,
       "value": 0.0
     },
     {
@@ -804,24 +804,24 @@
       "team": "SEA",
       "owner": "PHIL",
       "actual_wins": 9.0,
-      "optimal_wins": 10.0,
-      "value": -1.0
+      "optimal_wins": 11.0,
+      "value": -2.0
     },
     {
       "pick": 6,
       "team": "DEN",
       "owner": "DOM",
-      "actual_wins": 10.0,
+      "actual_wins": 11.0,
       "optimal_wins": 10.0,
-      "value": 0.0
+      "value": 1.0
     },
     {
       "pick": 7,
       "team": "CIN",
       "owner": "ANT",
       "actual_wins": 9.0,
-      "optimal_wins": 9.0,
-      "value": 0.0
+      "optimal_wins": 10.0,
+      "value": -1.0
     },
     {
       "pick": 8,
@@ -852,56 +852,56 @@
       "team": "HOU",
       "owner": "ANT",
       "actual_wins": 5.0,
-      "optimal_wins": 8.0,
-      "value": -3.0
+      "optimal_wins": 8.5,
+      "value": -3.5
     },
     {
       "pick": 12,
       "team": "GB",
       "owner": "FUR",
-      "actual_wins": 7.0,
-      "optimal_wins": 8.0,
-      "value": -1.0
+      "actual_wins": 8.0,
+      "optimal_wins": 8.5,
+      "value": -0.5
     },
     {
       "pick": 13,
       "team": "KC",
       "owner": "KEV",
       "actual_wins": 9.0,
-      "optimal_wins": 7.5,
-      "value": 1.5
+      "optimal_wins": 8.0,
+      "value": 1.0
     },
     {
       "pick": 14,
       "team": "NE",
       "owner": "ADAM B",
       "actual_wins": 7.0,
-      "optimal_wins": 7.0,
-      "value": 0.0
+      "optimal_wins": 8.0,
+      "value": -1.0
     },
     {
       "pick": 15,
       "team": "CHI",
       "owner": "PHIL",
       "actual_wins": 11.0,
-      "optimal_wins": 7.0,
-      "value": 4.0
+      "optimal_wins": 8.0,
+      "value": 3.0
     },
     {
       "pick": 16,
       "team": "DAL",
       "owner": "MARZ",
       "actual_wins": 5.0,
-      "optimal_wins": 7.0,
-      "value": -2.0
+      "optimal_wins": 8.0,
+      "value": -3.0
     },
     {
       "pick": 17,
       "team": "JAX",
       "owner": "LON",
-      "actual_wins": 9.0,
+      "actual_wins": 10.0,
       "optimal_wins": 7.0,
-      "value": 2.0
+      "value": 3.0
     },
     {
       "pick": 18,
@@ -915,9 +915,9 @@
       "pick": 19,
       "team": "NYG",
       "owner": "DOM",
-      "actual_wins": 7.5,
+      "actual_wins": 8.5,
       "optimal_wins": 5.0,
-      "value": 2.5
+      "value": 3.5
     },
     {
       "pick": 20,
@@ -939,25 +939,25 @@
       "pick": 22,
       "team": "ATL",
       "owner": "DOM",
-      "actual_wins": 3.0,
-      "optimal_wins": 4.0,
+      "actual_wins": 4.0,
+      "optimal_wins": 5.0,
       "value": -1.0
     },
     {
       "pick": 23,
       "team": "PIT",
       "owner": "ADAM B",
-      "actual_wins": 8.0,
-      "optimal_wins": 4.0,
+      "actual_wins": 8.5,
+      "optimal_wins": 4.5,
       "value": 4.0
     },
     {
       "pick": 24,
       "team": "NO",
       "owner": "FUR",
-      "actual_wins": 3.0,
+      "actual_wins": 4.0,
       "optimal_wins": 4.0,
-      "value": -1.0
+      "value": 0.0
     },
     {
       "pick": 25,
@@ -971,24 +971,24 @@
       "pick": 26,
       "team": "CAR",
       "owner": "MERG",
-      "actual_wins": 7.0,
-      "optimal_wins": 3.0,
+      "actual_wins": 8.0,
+      "optimal_wins": 4.0,
       "value": 4.0
     },
     {
       "pick": 27,
       "team": "TEN",
       "owner": "PHIL",
-      "actual_wins": 2.0,
-      "optimal_wins": 3.0,
+      "actual_wins": 3.0,
+      "optimal_wins": 4.0,
       "value": -1.0
     },
     {
       "pick": 28,
       "team": "NYJ",
       "owner": "ANT",
-      "actual_wins": 4.0,
-      "optimal_wins": 2.0,
+      "actual_wins": 5.0,
+      "optimal_wins": 3.0,
       "value": 2.0
     },
     {
@@ -1153,12 +1153,12 @@
       "w15": {
         "w": 0,
         "l": 1,
-        "t": 0,
-        "pct": 0.425,
-        "cum_pct": 0.425,
+        "t": 1,
+        "pct": 0.4268,
+        "cum_pct": 0.4268,
         "cum_w": 17,
         "cum_l": 23,
-        "cum_t": 0
+        "cum_t": 1
       }
     },
     "ANT": {
@@ -1303,13 +1303,13 @@
         "cum_t": 0
       },
       "w15": {
-        "w": 0,
-        "l": 0,
+        "w": 1,
+        "l": 2,
         "t": 0,
-        "pct": 0.4615,
-        "cum_pct": 0.4615,
-        "cum_w": 18,
-        "cum_l": 21,
+        "pct": 0.4524,
+        "cum_pct": 0.4524,
+        "cum_w": 19,
+        "cum_l": 23,
         "cum_t": 0
       }
     },
@@ -1455,12 +1455,12 @@
         "cum_t": 1
       },
       "w15": {
-        "w": 0,
+        "w": 3,
         "l": 0,
         "t": 0,
-        "pct": 0.5256,
-        "cum_pct": 0.5256,
-        "cum_w": 20,
+        "pct": 0.5595,
+        "cum_pct": 0.5595,
+        "cum_w": 23,
         "cum_l": 18,
         "cum_t": 1
       }
@@ -1607,12 +1607,12 @@
         "cum_t": 0
       },
       "w15": {
-        "w": 0,
+        "w": 2,
         "l": 1,
         "t": 0,
-        "pct": 0.35,
-        "cum_pct": 0.35,
-        "cum_w": 14,
+        "pct": 0.381,
+        "cum_pct": 0.381,
+        "cum_w": 16,
         "cum_l": 26,
         "cum_t": 0
       }
@@ -1759,13 +1759,13 @@
         "cum_t": 1
       },
       "w15": {
-        "w": 0,
-        "l": 0,
+        "w": 1,
+        "l": 2,
         "t": 0,
-        "pct": 0.5256,
-        "cum_pct": 0.5256,
-        "cum_w": 20,
-        "cum_l": 18,
+        "pct": 0.5119,
+        "cum_pct": 0.5119,
+        "cum_w": 21,
+        "cum_l": 20,
         "cum_t": 1
       }
     },
@@ -1912,13 +1912,13 @@
       },
       "w15": {
         "w": 0,
-        "l": 0,
-        "t": 0,
-        "pct": 0.359,
-        "cum_pct": 0.359,
+        "l": 1,
+        "t": 1,
+        "pct": 0.3537,
+        "cum_pct": 0.3537,
         "cum_w": 14,
-        "cum_l": 25,
-        "cum_t": 0
+        "cum_l": 26,
+        "cum_t": 1
       }
     },
     "LON": {
@@ -2063,13 +2063,13 @@
         "cum_t": 0
       },
       "w15": {
-        "w": 1,
-        "l": 0,
+        "w": 2,
+        "l": 1,
         "t": 0,
-        "pct": 0.675,
-        "cum_pct": 0.675,
-        "cum_w": 27,
-        "cum_l": 13,
+        "pct": 0.6667,
+        "cum_pct": 0.6667,
+        "cum_w": 28,
+        "cum_l": 14,
         "cum_t": 0
       }
     },
@@ -2216,12 +2216,12 @@
       },
       "w15": {
         "w": 1,
-        "l": 0,
+        "l": 2,
         "t": 0,
-        "pct": 0.625,
-        "cum_pct": 0.625,
+        "pct": 0.5952,
+        "cum_pct": 0.5952,
         "cum_w": 25,
-        "cum_l": 15,
+        "cum_l": 17,
         "cum_t": 0
       }
     },
@@ -2367,13 +2367,13 @@
         "cum_t": 0
       },
       "w15": {
-        "w": 0,
-        "l": 0,
+        "w": 2,
+        "l": 1,
         "t": 0,
-        "pct": 0.6154,
-        "cum_pct": 0.6154,
-        "cum_w": 24,
-        "cum_l": 15,
+        "pct": 0.619,
+        "cum_pct": 0.619,
+        "cum_w": 26,
+        "cum_l": 16,
         "cum_t": 0
       }
     },
@@ -2519,12 +2519,12 @@
         "cum_t": 0
       },
       "w15": {
-        "w": 1,
+        "w": 2,
         "l": 1,
         "t": 0,
-        "pct": 0.5366,
-        "cum_pct": 0.5366,
-        "cum_w": 22,
+        "pct": 0.5476,
+        "cum_pct": 0.5476,
+        "cum_w": 23,
         "cum_l": 19,
         "cum_t": 0
       }
@@ -2669,7 +2669,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "T"
       }
     },
     "CIN": {
@@ -2716,7 +2716,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "HOU": {
@@ -2763,7 +2763,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "NYJ": {
@@ -2810,7 +2810,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "ATL": {
@@ -2857,7 +2857,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "DEN": {
@@ -2904,7 +2904,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "NYG": {
@@ -2951,7 +2951,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "GB": {
@@ -2998,7 +2998,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "NO": {
@@ -3045,7 +3045,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "PHI": {
@@ -3139,7 +3139,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "IND": {
@@ -3186,7 +3186,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "WAS": {
@@ -3233,7 +3233,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "BAL": {
@@ -3280,7 +3280,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "T"
       }
     },
     "KC": {
@@ -3374,7 +3374,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "JAX": {
@@ -3421,7 +3421,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "SF": {
@@ -3515,7 +3515,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "BUF": {
@@ -3609,7 +3609,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "DAL": {
@@ -3656,7 +3656,7 @@
         "result": "BYE"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "CAR": {
@@ -3703,7 +3703,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "LAR": {
@@ -3750,7 +3750,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "MIN": {
@@ -3797,7 +3797,7 @@
         "result": "W"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "CHI": {
@@ -3938,7 +3938,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "ARI": {
@@ -3985,7 +3985,7 @@
         "result": "BYE"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "LV": {
@@ -4032,7 +4032,7 @@
         "result": "L"
       },
       "w15": {
-        "result": "PEND"
+        "result": "L"
       }
     }
   }
