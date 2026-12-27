@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 16:48:32",
+  "updated": "2026-12-27 17:18:46",
   "current_week": 16,
   "total_weeks": 18,
   "week_order": [
@@ -67,21 +67,6 @@
       "gb": 0
     },
     {
-      "owner": "MERG",
-      "teams": [
-        "CAR",
-        "LAR",
-        "MIN"
-      ],
-      "w": 26,
-      "l": 17,
-      "t": 0,
-      "pd": 134,
-      "pct": 0.6047,
-      "rank": 2,
-      "gb": 2.5
-    },
-    {
       "owner": "MARZ",
       "teams": [
         "BUF",
@@ -93,8 +78,23 @@
       "t": 0,
       "pd": 98,
       "pct": 0.6047,
-      "rank": 3,
+      "rank": 2,
       "gb": 2.5
+    },
+    {
+      "owner": "MERG",
+      "teams": [
+        "CAR",
+        "LAR",
+        "MIN"
+      ],
+      "w": 26,
+      "l": 18,
+      "t": 0,
+      "pd": 127,
+      "pct": 0.5909,
+      "rank": 3,
+      "gb": 3.0
     },
     {
       "owner": "PHIL",
@@ -133,11 +133,11 @@
         "IND",
         "WAS"
       ],
-      "w": 21,
-      "l": 20,
+      "w": 22,
+      "l": 21,
       "t": 1,
-      "pd": -7,
-      "pct": 0.5119,
+      "pd": -18,
+      "pct": 0.5114,
       "rank": 6,
       "gb": 6.5
     },
@@ -148,13 +148,13 @@
         "HOU",
         "NYJ"
       ],
-      "w": 20,
+      "w": 21,
       "l": 23,
       "t": 0,
-      "pd": 66,
-      "pct": 0.4651,
+      "pd": 84,
+      "pct": 0.4773,
       "rank": 7,
-      "gb": 8.5
+      "gb": 8.0
     },
     {
       "owner": "ADAM B",
@@ -280,11 +280,11 @@
       "owner": "ANT",
       "team": "CIN",
       "name": "Cincinnati Bengals",
-      "w": 9,
+      "w": 10,
       "l": 5,
       "t": 0,
-      "pct": 0.6429,
-      "pd": 61,
+      "pct": 0.6667,
+      "pd": 79,
       "w2025": 6
     },
     {
@@ -413,10 +413,10 @@
       "team": "IND",
       "name": "Indianapolis Colts",
       "w": 4,
-      "l": 10,
+      "l": 11,
       "t": 0,
-      "pct": 0.2857,
-      "pd": -69,
+      "pct": 0.2667,
+      "pd": -87,
       "w2025": 8
     },
     {
@@ -437,10 +437,10 @@
       "team": "MIN",
       "name": "Minnesota Vikings",
       "w": 10,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pct": 0.7143,
-      "pd": 50,
+      "pct": 0.6667,
+      "pd": 43,
       "w2025": 9
     },
     {
@@ -496,11 +496,11 @@
       "owner": "JIMMY",
       "team": "WAS",
       "name": "Washington Commanders",
-      "w": 6,
+      "w": 7,
       "l": 7,
       "t": 1,
-      "pct": 0.4643,
-      "pd": -20,
+      "pct": 0.5,
+      "pd": -13,
       "w2025": 5
     },
     {
@@ -821,9 +821,9 @@
       "pick": 7,
       "team": "CIN",
       "owner": "ANT",
-      "actual_wins": 9.0,
+      "actual_wins": 10.0,
       "optimal_wins": 10.0,
-      "value": -1.0
+      "value": 0.0
     },
     {
       "pick": 8,
@@ -838,8 +838,8 @@
       "team": "LAC",
       "owner": "ADAM B",
       "actual_wins": 2.0,
-      "optimal_wins": 9.0,
-      "value": -7.0
+      "optimal_wins": 10.0,
+      "value": -8.0
     },
     {
       "pick": 10,
@@ -910,8 +910,8 @@
       "team": "IND",
       "owner": "JIMMY",
       "actual_wins": 4.0,
-      "optimal_wins": 6.5,
-      "value": -2.5
+      "optimal_wins": 7.5,
+      "value": -3.5
     },
     {
       "pick": 19,
@@ -965,9 +965,9 @@
       "pick": 25,
       "team": "WAS",
       "owner": "JIMMY",
-      "actual_wins": 6.5,
+      "actual_wins": 7.5,
       "optimal_wins": 4.0,
-      "value": 2.5
+      "value": 3.5
     },
     {
       "pick": 26,
@@ -1325,12 +1325,12 @@
         "cum_t": 0
       },
       "w16": {
-        "w": 1,
+        "w": 2,
         "l": 0,
         "t": 0,
-        "pct": 0.4651,
-        "cum_pct": 0.4651,
-        "cum_w": 20,
+        "pct": 0.4773,
+        "cum_pct": 0.4773,
+        "cum_w": 21,
         "cum_l": 23,
         "cum_t": 0
       }
@@ -1811,13 +1811,13 @@
         "cum_t": 1
       },
       "w16": {
-        "w": 0,
-        "l": 0,
+        "w": 1,
+        "l": 1,
         "t": 0,
-        "pct": 0.5119,
-        "cum_pct": 0.5119,
-        "cum_w": 21,
-        "cum_l": 20,
+        "pct": 0.5114,
+        "cum_pct": 0.5114,
+        "cum_w": 22,
+        "cum_l": 21,
         "cum_t": 1
       }
     },
@@ -2460,12 +2460,12 @@
       },
       "w16": {
         "w": 0,
-        "l": 1,
+        "l": 2,
         "t": 0,
-        "pct": 0.6047,
-        "cum_pct": 0.6047,
+        "pct": 0.5909,
+        "cum_pct": 0.5909,
         "cum_w": 26,
-        "cum_l": 17,
+        "cum_l": 18,
         "cum_t": 0
       }
     },
@@ -2830,7 +2830,7 @@
         "result": "L"
       },
       "w16": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "HOU": {
@@ -3330,7 +3330,7 @@
         "result": "L"
       },
       "w16": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "WAS": {
@@ -3380,7 +3380,7 @@
         "result": "L"
       },
       "w16": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "BAL": {
@@ -3980,7 +3980,7 @@
         "result": "L"
       },
       "w16": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "CHI": {
