@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 21:25:42",
+  "updated": "2026-12-29 16:20:33",
   "current_week": 16,
   "total_weeks": 18,
   "week_order": [
@@ -112,6 +112,21 @@
       "gb": 5.0
     },
     {
+      "owner": "JIMMY",
+      "teams": [
+        "DET",
+        "IND",
+        "WAS"
+      ],
+      "w": 23,
+      "l": 21,
+      "t": 1,
+      "pd": -11,
+      "pct": 0.5222,
+      "rank": 5,
+      "gb": 6.5
+    },
+    {
       "owner": "DOM",
       "teams": [
         "ATL",
@@ -119,27 +134,12 @@
         "NYG"
       ],
       "w": 23,
-      "l": 20,
-      "t": 1,
-      "pd": -89,
-      "pct": 0.5341,
-      "rank": 5,
-      "gb": 6.0
-    },
-    {
-      "owner": "JIMMY",
-      "teams": [
-        "DET",
-        "IND",
-        "WAS"
-      ],
-      "w": 22,
       "l": 21,
       "t": 1,
-      "pd": -18,
-      "pct": 0.5114,
+      "pd": -96,
+      "pct": 0.5222,
       "rank": 6,
-      "gb": 7.0
+      "gb": 6.5
     },
     {
       "owner": "ANT",
@@ -244,11 +244,11 @@
       "owner": "JIMMY",
       "team": "DET",
       "name": "Detroit Lions",
-      "w": 11,
+      "w": 12,
       "l": 3,
       "t": 0,
-      "pct": 0.7857,
-      "pd": 82,
+      "pct": 0.8,
+      "pd": 89,
       "w2025": 9
     },
     {
@@ -425,10 +425,10 @@
       "team": "NYG",
       "name": "New York Giants",
       "w": 8,
-      "l": 5,
+      "l": 6,
       "t": 1,
-      "pct": 0.6071,
-      "pd": -14,
+      "pct": 0.5667,
+      "pd": -21,
       "w2025": 4
     },
     {
@@ -797,8 +797,8 @@
       "pick": 4,
       "team": "DET",
       "owner": "JIMMY",
-      "actual_wins": 11.0,
-      "optimal_wins": 11.0,
+      "actual_wins": 12.0,
+      "optimal_wins": 12.0,
       "value": 0.0
     },
     {
@@ -1488,12 +1488,12 @@
       },
       "w16": {
         "w": 0,
-        "l": 2,
+        "l": 3,
         "t": 0,
-        "pct": 0.5341,
-        "cum_pct": 0.5341,
+        "pct": 0.5222,
+        "cum_pct": 0.5222,
         "cum_w": 23,
-        "cum_l": 20,
+        "cum_l": 21,
         "cum_t": 1
       }
     },
@@ -1811,12 +1811,12 @@
         "cum_t": 1
       },
       "w16": {
-        "w": 1,
+        "w": 2,
         "l": 1,
         "t": 0,
-        "pct": 0.5114,
-        "cum_pct": 0.5114,
-        "cum_w": 22,
+        "pct": 0.5222,
+        "cum_pct": 0.5222,
+        "cum_w": 23,
         "cum_l": 21,
         "cum_t": 1
       }
@@ -3080,7 +3080,7 @@
         "result": "W"
       },
       "w16": {
-        "result": "PEND"
+        "result": "L"
       }
     },
     "GB": {
@@ -3280,7 +3280,7 @@
         "result": "W"
       },
       "w16": {
-        "result": "PEND"
+        "result": "W"
       }
     },
     "IND": {
